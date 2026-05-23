@@ -1,0 +1,63 @@
+config;source_article;logical_fallacies;labels;Nofal
+edu;You should give me a promotion. I have a lot of debt and am behind on my rent.;appeal to emotion;2; I have a lot of debt and am behind on my rent. Culd you give me a promotion?
+edu;"Child: This fish tastes funny. I don’t want to eat this.
+Parent: There are children starving in Africa. Eat your dinner.";fallacy of relevance;8;"""Child: This fish tastes funny. I don’t want to eat this.
+Parent: I want you to eat your dinner."""
+edu;"""Florida is the most important state because it has sun and beaches.""";fallacy of extension;6;"""Florida has sun and beaches."""
+edu;"""I am a great leader because I make great leadership decisions. The proof that I make great leadership decisions is that I am a great leader, and that's what leaders do."" ";circular reasoning;3;"""I belive that I am a great leader and I make great leadership decisions""."
+edu;"""You were late tonight. You must be cheating!""";faulty generalization;11;"""You were late tonight. Is there any reason?"""
+edu;"“There aren’t any good restaurants in Sydney; I tried two and they were both horrible.”";faulty generalization;11;“There could be good restaurants in Sidney, but  I tried two and they were both horrible.”
+edu;The bigger a child's shoe size, the better the child's handwriting;false causality;9;A child's shoe size doesn't have any relation whith the handwriting
+edu;A mother tells her children not to leave the yard because there might be wild animals in the woods.;appeal to emotion;2;A mother tells her childre not to leave the yard cause it could be dangerous, but using scary methods could be manipulation.
+edu;Allowing gay marriage puts us on the way to polygamy and bestiality;faulty generalization;11;Allowing gay marriage does not put us on the way to polygamy and bestiality
+edu;Allowing people to possess guns is like giving a bomb to a bunch of kids.;fallacy of logic;7;Allowing people to possess guns is not like giving a bomb to a bunch of kids.
+edu;Since many people believe this, then it must be true;ad populum;1;Although many people believe this, it isn't necessarily true
+edu;An opinion article in a campus newspaper states that in an all-campus survey 95% of students think that tuition should be lowered and therefore tuition should be lowered immediately.;ad populum;1;An opinion article in a campus newspaper states that in an all-campus survey 95% of students think that tuition should be lowered, that represents the opinion of the mayority of students.
+edu;"Mike: It is morally wrong to cheat on your spouse, why on earth would you have done that?
+Ken: But what is morality exactly?
+Mike: It’s a code of conduct shared by cultures.
+Ken: But who creates this code?...";fallacy of relevance;8;Asking about moralty doesn't answer the question of Mike.
+edu;Bertrand declares that a teapot is, at this very moment, in orbit around the Sun between the Earth and Mars, and that because no one can prove him wrong, his claim is therefore a valid one.;intentional;12;Bertrand declares that a teapot is, at this very moment, in orbit around the Sun between the Earth and Mars, and that because no one can prove him wrong. Is not a reason to tell it's a true statement
+edu;"Debate moderator: ""What will you do to fix the economic crisis?"" Candidate: ""It's important to focus on what started this crisis to begin with. My opponent...""";fallacy of relevance;8;"Debate moderator: ""What will you do to fix the economic crisis?"" Candidate: ""Pointing my opponent doesn't answer the question"""
+edu;Every time I go to sleep, the sun goes down. Therefore, my sleeping causes the sun to set.;false causality;9;Every time i go to sleep, teh sun goes down. But my slpeeping doesn' cause the sun to set.
+edu;every time Joe goes swimming he is wearing his Speedos. Something about wearing that Speedo must make him want to go swimming.;false causality;9;Every time Joe goes swimming he is wearing his Speedos
+edu;Fortnite is the best game ever. Everyone is playing it!;ad populum;1;Everyone is playing Fortnite. It doesn't it is the best game ever.
+edu;George Bush is a good communicator because he speaks effectively.;circular reasoning;3;George Bush is a good communicator.
+edu;Having a television rating system is like being in prison.  Both infringe on one's rights.;faulty generalization;11;Having a television rating system is not like being in prison.
+edu;"I know the Professor said that the Bridges of Madison County was smarmy trash and lacked any artistic worth. But I still think he's wrong. After all, it was on the best-seller list for over 100 weeks.
+
+Identify the logical fallacy commited in this argument.";ad populum;1;"I know the Professor said that the Bridges of Madison County was smarmy trash and lacked any artistic worth. It was on the best-seller list for over 100 weeks. It is not incompatible.
+
+Identify the logical fallacy commited in this argument."
+edu;If we ban Hummers because they are bad for the environment, eventually the government will ban all cars, so we should not ban Hummers.;faulty generalization;11;I think that is not a good idea to ban Hummer because they are bad for the environment.
+edu;Senator Randall isn't lying when she says she cares about her constituents—she wouldn't lie to people she cares about.;circular reasoning;3;I think that Senator Randall cares about her constituents
+edu;"If Joe eats greasy food, he will feel sick.
+Joe feels sick.
+Therefore, Joe ate greasy food.";fallacy of logic;7;"If Joe eats greasy food, he will feel sick.
+Joe feels sick.
+Maybe, Joe ate greasy food."
+edu;Students should not be allowed to park in lots now reserved for faculty because those lots should be for faculty only.;circular reasoning;3;In my opinion, students should not be allowed to park in lots now reserved for faculty.
+edu;"John: I think we should hire someone to redesign our website.
+Lola: You're saying we should throw our money away on external resources instead of building up our in-house design team? That's going to hurt our company in the long run.";fallacy of extension;6;"John: I think we should hire someone to redesign our website.
+Lola: I think that we should use those resources to bouild up our in-house design team."
+edu;Mayor Blake wants to create more bicycle lanes in Lowell. Why is he forcing us to give up our cars and bike everywhere?;fallacy of extension;6;Mayor Blake wants to create more bicycle lanes in Lowell. That doesn't us to give up our cars and bike everywhere.
+edu;If Mom didn't turn off the air conditioner, then clearly she must be too hot.;false dilemma;10;Mom didn't turn off the air conditioner, it is possible she was too hot.
+edu;I work out in the morning because it worked for my friend.;faulty generalization;11;My friend worked out in mornings. Is not a reason to certificate is going to work to me. 
+edu;"My opponent suggests that lowering taxes will be a good idea -- this is coming from a woman who eats a pint of Ben and Jerry’s each night!
+Mi oponente sugiere que bajar los impuestos será una buena idea, ¡esto viene de una mujer que se come una pinta de Ben y Jerry cada noche!";ad hominem;0;My opponent suggests that lowering taxes will be a good idea. Her personal habits are not a reason to invalidate her statements.
+edu;"Nature gives people diseases and sickness; therefore, it is morally wrong to interfere with nature and treat sick people with medicine.";fallacy of credibility;5;"Nature gives people diseases and sickness; but is not morally wrong to interfere with nature and treat sick people with medicine."
+edu;All women care about are their looks.;faulty generalization;11;Not all women care about are their looks.
+edu;"If Joe eats greasy food, he will feel sick.
+Joe feels sick.
+Therefore, Joe ate greasy food.";fallacy of logic;7;Not every time that joe feels sick is because he ate greasy food.
+edu;Either we go to war, or we appear weak;false dilemma;10;Not going to war doesn't mean we appear weak.
+edu;Either support gun confiscation or have the government provide everyone with his own private nuclear warhead, you decide which one.;false dilemma;10;Not supporting gun confiscation doesn't mean you want the government provide everyone with his own private nuclear warhead.
+edu;Not tipping your waiter is like stealing money right out of someone's wallet.;fallacy of logic;7;Not tipping your waiter is not like stealing money right out of someone's wallet.
+edu;If we teach anton how to drive the car, he’ll want to learn how to fly helicopters next!;faulty generalization;11;Teaching anton how to drive the car doesnt' necesarilly mean he’ll want to learn how to fly helicopters next.
+edu;"The student didn't want to participate in the beach cleanup. Later, the student's advisor says ""I can't believe she doesn't believe in climate change"".";fallacy of extension;6;The student didn't want to participate in the beach cleanup. That can not determinate student's opinion about climate change.
+edu;This herbal supplement is made from a plant that grows in Zambia. It must be healthier than taking that medication, which is full of chemicals I can't pronounce.;fallacy of credibility;5;This herbal supplement is made from a plant that grows in Zambia. Medication is full of chemicals I can't pronounce. 
+edu;That answer you just gave cannot be right because you are always so rude.;ad hominem;0;You are always so rude, but that doesn' affect to the answer you just gave me. 
+edu;You’re a vegetarian? You do realize that Hitler was a vegetarian, too?;ad hominem;0;You are vegetarian. Hitler was vegetarian. This fact does not atributte anithing negative to you. 
+edu;You have to give me a passing grade. I spent 150 hours on that project and missed every party this quarter.;appeal to emotion;2;You have not necesarilly give me a passing grade because I spent 150 hours on that project and missed every party this quarter.
+edu;You oppose a senator's proposal to extend government-funded health care to poor minority children because that senator is a liberal Democrat.;ad hominem;0;You oppose a senator's proposal to extend government-funded health care to poor minority children. That senator is a liberal Democrat.
+edu;Your brain is made of molecules.  Molecules are not the source of consciousness.  Therefore, your brain cannot be the source of consciousness.;faulty generalization;11;Your brain is made of molecules.  Molecules are not the source of consciousness.
